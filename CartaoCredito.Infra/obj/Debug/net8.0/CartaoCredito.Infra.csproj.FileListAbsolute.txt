@@ -1,0 +1,17 @@
+C:\CadastroCliente\CadastroClienteCore\CartaoCredito.Infra\bin\Debug\net8.0\CartaoCredito.Infra.deps.json
+C:\CadastroCliente\CadastroClienteCore\CartaoCredito.Infra\bin\Debug\net8.0\CartaoCredito.Infra.runtimeconfig.json
+C:\CadastroCliente\CadastroClienteCore\CartaoCredito.Infra\bin\Debug\net8.0\CartaoCredito.Infra.dll
+C:\CadastroCliente\CadastroClienteCore\CartaoCredito.Infra\bin\Debug\net8.0\CartaoCredito.Infra.pdb
+C:\CadastroCliente\CadastroClienteCore\CartaoCredito.Infra\bin\Debug\net8.0\CartaoCredito.Domain.dll
+C:\CadastroCliente\CadastroClienteCore\CartaoCredito.Infra\bin\Debug\net8.0\CartaoCredito.Domain.pdb
+C:\CadastroCliente\CadastroClienteCore\CartaoCredito.Infra\obj\Debug\net8.0\CartaoCredito.Infra.csproj.AssemblyReference.cache
+C:\CadastroCliente\CadastroClienteCore\CartaoCredito.Infra\obj\Debug\net8.0\CartaoCredito.Infra.GeneratedMSBuildEditorConfig.editorconfig
+C:\CadastroCliente\CadastroClienteCore\CartaoCredito.Infra\obj\Debug\net8.0\CartaoCredito.Infra.AssemblyInfoInputs.cache
+C:\CadastroCliente\CadastroClienteCore\CartaoCredito.Infra\obj\Debug\net8.0\CartaoCredito.Infra.AssemblyInfo.cs
+C:\CadastroCliente\CadastroClienteCore\CartaoCredito.Infra\obj\Debug\net8.0\CartaoCredito.Infra.csproj.CoreCompileInputs.cache
+C:\CadastroCliente\CadastroClienteCore\CartaoCredito.Infra\obj\Debug\net8.0\CartaoCredito.Infra.dll
+C:\CadastroCliente\CadastroClienteCore\CartaoCredito.Infra\obj\Debug\net8.0\refint\CartaoCredito.Infra.dll
+C:\CadastroCliente\CadastroClienteCore\CartaoCredito.Infra\obj\Debug\net8.0\CartaoCredito.Infra.pdb
+C:\CadastroCliente\CadastroClienteCore\CartaoCredito.Infra\obj\Debug\net8.0\CartaoCredito.Infra.genruntimeconfig.cache
+C:\CadastroCliente\CadastroClienteCore\CartaoCredito.Infra\obj\Debug\net8.0\ref\CartaoCredito.Infra.dll
+C:\CadastroCliente\CadastroClienteCore\CartaoCredito.Infra\obj\Debug\net8.0\CartaoCredito.Infra.csproj.CopyComplete

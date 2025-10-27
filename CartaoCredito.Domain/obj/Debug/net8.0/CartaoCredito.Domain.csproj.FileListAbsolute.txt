@@ -1,0 +1,11 @@
+C:\CadastroCliente\CadastroClienteCore\CartaoCredito.Domain\bin\Debug\net8.0\CartaoCredito.Domain.deps.json
+C:\CadastroCliente\CadastroClienteCore\CartaoCredito.Domain\bin\Debug\net8.0\CartaoCredito.Domain.dll
+C:\CadastroCliente\CadastroClienteCore\CartaoCredito.Domain\bin\Debug\net8.0\CartaoCredito.Domain.pdb
+C:\CadastroCliente\CadastroClienteCore\CartaoCredito.Domain\obj\Debug\net8.0\CartaoCredito.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\CadastroCliente\CadastroClienteCore\CartaoCredito.Domain\obj\Debug\net8.0\CartaoCredito.Domain.AssemblyInfoInputs.cache
+C:\CadastroCliente\CadastroClienteCore\CartaoCredito.Domain\obj\Debug\net8.0\CartaoCredito.Domain.AssemblyInfo.cs
+C:\CadastroCliente\CadastroClienteCore\CartaoCredito.Domain\obj\Debug\net8.0\CartaoCredito.Domain.csproj.CoreCompileInputs.cache
+C:\CadastroCliente\CadastroClienteCore\CartaoCredito.Domain\obj\Debug\net8.0\CartaoCredito.Domain.dll
+C:\CadastroCliente\CadastroClienteCore\CartaoCredito.Domain\obj\Debug\net8.0\refint\CartaoCredito.Domain.dll
+C:\CadastroCliente\CadastroClienteCore\CartaoCredito.Domain\obj\Debug\net8.0\CartaoCredito.Domain.pdb
+C:\CadastroCliente\CadastroClienteCore\CartaoCredito.Domain\obj\Debug\net8.0\ref\CartaoCredito.Domain.dll

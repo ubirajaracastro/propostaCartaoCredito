@@ -1,0 +1,11 @@
+C:\CadastroCliente\CadastroClienteCore\CadastroCliente.Domain\bin\Debug\net8.0\CadastroCliente.Domain.deps.json
+C:\CadastroCliente\CadastroClienteCore\CadastroCliente.Domain\bin\Debug\net8.0\CadastroCliente.Domain.dll
+C:\CadastroCliente\CadastroClienteCore\CadastroCliente.Domain\bin\Debug\net8.0\CadastroCliente.Domain.pdb
+C:\CadastroCliente\CadastroClienteCore\CadastroCliente.Domain\obj\Debug\net8.0\CadastroCliente.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\CadastroCliente\CadastroClienteCore\CadastroCliente.Domain\obj\Debug\net8.0\CadastroCliente.Domain.AssemblyInfoInputs.cache
+C:\CadastroCliente\CadastroClienteCore\CadastroCliente.Domain\obj\Debug\net8.0\CadastroCliente.Domain.AssemblyInfo.cs
+C:\CadastroCliente\CadastroClienteCore\CadastroCliente.Domain\obj\Debug\net8.0\CadastroCliente.Domain.csproj.CoreCompileInputs.cache
+C:\CadastroCliente\CadastroClienteCore\CadastroCliente.Domain\obj\Debug\net8.0\CadastroCliente.Domain.dll
+C:\CadastroCliente\CadastroClienteCore\CadastroCliente.Domain\obj\Debug\net8.0\refint\CadastroCliente.Domain.dll
+C:\CadastroCliente\CadastroClienteCore\CadastroCliente.Domain\obj\Debug\net8.0\CadastroCliente.Domain.pdb
+C:\CadastroCliente\CadastroClienteCore\CadastroCliente.Domain\obj\Debug\net8.0\ref\CadastroCliente.Domain.dll

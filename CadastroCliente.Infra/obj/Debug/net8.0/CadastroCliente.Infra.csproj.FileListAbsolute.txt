@@ -1,0 +1,17 @@
+C:\CadastroCliente\CadastroClienteCore\CadastroCliente.Infra\bin\Debug\net8.0\CadastroCliente.Infra.deps.json
+C:\CadastroCliente\CadastroClienteCore\CadastroCliente.Infra\bin\Debug\net8.0\CadastroCliente.Infra.dll
+C:\CadastroCliente\CadastroClienteCore\CadastroCliente.Infra\bin\Debug\net8.0\CadastroCliente.Infra.pdb
+C:\CadastroCliente\CadastroClienteCore\CadastroCliente.Infra\obj\Debug\net8.0\CadastroCliente.Infra.GeneratedMSBuildEditorConfig.editorconfig
+C:\CadastroCliente\CadastroClienteCore\CadastroCliente.Infra\obj\Debug\net8.0\CadastroCliente.Infra.AssemblyInfoInputs.cache
+C:\CadastroCliente\CadastroClienteCore\CadastroCliente.Infra\obj\Debug\net8.0\CadastroCliente.Infra.AssemblyInfo.cs
+C:\CadastroCliente\CadastroClienteCore\CadastroCliente.Infra\obj\Debug\net8.0\CadastroCliente.Infra.csproj.CoreCompileInputs.cache
+C:\CadastroCliente\CadastroClienteCore\CadastroCliente.Infra\obj\Debug\net8.0\CadastroCliente.Infra.dll
+C:\CadastroCliente\CadastroClienteCore\CadastroCliente.Infra\obj\Debug\net8.0\refint\CadastroCliente.Infra.dll
+C:\CadastroCliente\CadastroClienteCore\CadastroCliente.Infra\obj\Debug\net8.0\CadastroCliente.Infra.pdb
+C:\CadastroCliente\CadastroClienteCore\CadastroCliente.Infra\obj\Debug\net8.0\ref\CadastroCliente.Infra.dll
+C:\CadastroCliente\CadastroClienteCore\CadastroCliente.Infra\bin\Debug\net8.0\CadastroCliente.Infra.runtimeconfig.json
+C:\CadastroCliente\CadastroClienteCore\CadastroCliente.Infra\bin\Debug\net8.0\CadastroCliente.Domain.dll
+C:\CadastroCliente\CadastroClienteCore\CadastroCliente.Infra\bin\Debug\net8.0\CadastroCliente.Domain.pdb
+C:\CadastroCliente\CadastroClienteCore\CadastroCliente.Infra\obj\Debug\net8.0\CadastroCliente.Infra.csproj.AssemblyReference.cache
+C:\CadastroCliente\CadastroClienteCore\CadastroCliente.Infra\obj\Debug\net8.0\CadastroCliente.Infra.genruntimeconfig.cache
+C:\CadastroCliente\CadastroClienteCore\CadastroCliente.Infra\obj\Debug\net8.0\CadastroCliente.Infra.csproj.CopyComplete

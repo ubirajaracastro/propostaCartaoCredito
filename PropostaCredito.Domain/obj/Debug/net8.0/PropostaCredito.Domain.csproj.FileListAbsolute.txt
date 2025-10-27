@@ -1,0 +1,11 @@
+C:\CadastroCliente\CadastroClienteCore\PropostaCredito.Domain\bin\Debug\net8.0\PropostaCredito.Domain.deps.json
+C:\CadastroCliente\CadastroClienteCore\PropostaCredito.Domain\bin\Debug\net8.0\PropostaCredito.Domain.dll
+C:\CadastroCliente\CadastroClienteCore\PropostaCredito.Domain\bin\Debug\net8.0\PropostaCredito.Domain.pdb
+C:\CadastroCliente\CadastroClienteCore\PropostaCredito.Domain\obj\Debug\net8.0\PropostaCredito.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\CadastroCliente\CadastroClienteCore\PropostaCredito.Domain\obj\Debug\net8.0\PropostaCredito.Domain.AssemblyInfoInputs.cache
+C:\CadastroCliente\CadastroClienteCore\PropostaCredito.Domain\obj\Debug\net8.0\PropostaCredito.Domain.AssemblyInfo.cs
+C:\CadastroCliente\CadastroClienteCore\PropostaCredito.Domain\obj\Debug\net8.0\PropostaCredito.Domain.csproj.CoreCompileInputs.cache
+C:\CadastroCliente\CadastroClienteCore\PropostaCredito.Domain\obj\Debug\net8.0\PropostaCredito.Domain.dll
+C:\CadastroCliente\CadastroClienteCore\PropostaCredito.Domain\obj\Debug\net8.0\refint\PropostaCredito.Domain.dll
+C:\CadastroCliente\CadastroClienteCore\PropostaCredito.Domain\obj\Debug\net8.0\PropostaCredito.Domain.pdb
+C:\CadastroCliente\CadastroClienteCore\PropostaCredito.Domain\obj\Debug\net8.0\ref\PropostaCredito.Domain.dll

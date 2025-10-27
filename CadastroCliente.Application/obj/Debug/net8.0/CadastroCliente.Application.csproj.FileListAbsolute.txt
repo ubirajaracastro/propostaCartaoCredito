@@ -1,0 +1,17 @@
+C:\CadastroCliente\CadastroClienteCore\CadastroCliente.Application\bin\Debug\net8.0\CadastroCliente.Application.deps.json
+C:\CadastroCliente\CadastroClienteCore\CadastroCliente.Application\bin\Debug\net8.0\CadastroCliente.Application.dll
+C:\CadastroCliente\CadastroClienteCore\CadastroCliente.Application\bin\Debug\net8.0\CadastroCliente.Application.pdb
+C:\CadastroCliente\CadastroClienteCore\CadastroCliente.Application\obj\Debug\net8.0\CadastroCliente.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\CadastroCliente\CadastroClienteCore\CadastroCliente.Application\obj\Debug\net8.0\CadastroCliente.Application.AssemblyInfoInputs.cache
+C:\CadastroCliente\CadastroClienteCore\CadastroCliente.Application\obj\Debug\net8.0\CadastroCliente.Application.AssemblyInfo.cs
+C:\CadastroCliente\CadastroClienteCore\CadastroCliente.Application\obj\Debug\net8.0\CadastroCliente.Application.csproj.CoreCompileInputs.cache
+C:\CadastroCliente\CadastroClienteCore\CadastroCliente.Application\obj\Debug\net8.0\CadastroCliente.Application.dll
+C:\CadastroCliente\CadastroClienteCore\CadastroCliente.Application\obj\Debug\net8.0\refint\CadastroCliente.Application.dll
+C:\CadastroCliente\CadastroClienteCore\CadastroCliente.Application\obj\Debug\net8.0\CadastroCliente.Application.pdb
+C:\CadastroCliente\CadastroClienteCore\CadastroCliente.Application\obj\Debug\net8.0\ref\CadastroCliente.Application.dll
+C:\CadastroCliente\CadastroClienteCore\CadastroCliente.Application\bin\Debug\net8.0\CadastroCliente.Domain.dll
+C:\CadastroCliente\CadastroClienteCore\CadastroCliente.Application\bin\Debug\net8.0\CadastroCliente.Infra.dll
+C:\CadastroCliente\CadastroClienteCore\CadastroCliente.Application\bin\Debug\net8.0\CadastroCliente.Domain.pdb
+C:\CadastroCliente\CadastroClienteCore\CadastroCliente.Application\bin\Debug\net8.0\CadastroCliente.Infra.pdb
+C:\CadastroCliente\CadastroClienteCore\CadastroCliente.Application\obj\Debug\net8.0\CadastroCliente.Application.csproj.AssemblyReference.cache
+C:\CadastroCliente\CadastroClienteCore\CadastroCliente.Application\obj\Debug\net8.0\CadastroCliente.Application.csproj.CopyComplete

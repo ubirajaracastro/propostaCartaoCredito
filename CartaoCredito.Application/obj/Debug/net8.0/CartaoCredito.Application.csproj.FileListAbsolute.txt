@@ -1,0 +1,17 @@
+C:\CadastroCliente\CadastroClienteCore\CartaoCredito.Application\bin\Debug\net8.0\CartaoCredito.Application.deps.json
+C:\CadastroCliente\CadastroClienteCore\CartaoCredito.Application\bin\Debug\net8.0\CartaoCredito.Application.dll
+C:\CadastroCliente\CadastroClienteCore\CartaoCredito.Application\bin\Debug\net8.0\CartaoCredito.Application.pdb
+C:\CadastroCliente\CadastroClienteCore\CartaoCredito.Application\bin\Debug\net8.0\CartaoCredito.Domain.dll
+C:\CadastroCliente\CadastroClienteCore\CartaoCredito.Application\bin\Debug\net8.0\CartaoCredito.Infra.dll
+C:\CadastroCliente\CadastroClienteCore\CartaoCredito.Application\bin\Debug\net8.0\CartaoCredito.Domain.pdb
+C:\CadastroCliente\CadastroClienteCore\CartaoCredito.Application\bin\Debug\net8.0\CartaoCredito.Infra.pdb
+C:\CadastroCliente\CadastroClienteCore\CartaoCredito.Application\obj\Debug\net8.0\CartaoCredito.Application.csproj.AssemblyReference.cache
+C:\CadastroCliente\CadastroClienteCore\CartaoCredito.Application\obj\Debug\net8.0\CartaoCredito.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\CadastroCliente\CadastroClienteCore\CartaoCredito.Application\obj\Debug\net8.0\CartaoCredito.Application.AssemblyInfoInputs.cache
+C:\CadastroCliente\CadastroClienteCore\CartaoCredito.Application\obj\Debug\net8.0\CartaoCredito.Application.AssemblyInfo.cs
+C:\CadastroCliente\CadastroClienteCore\CartaoCredito.Application\obj\Debug\net8.0\CartaoCredito.Application.csproj.CoreCompileInputs.cache
+C:\CadastroCliente\CadastroClienteCore\CartaoCredito.Application\obj\Debug\net8.0\CartaoCredito.Application.dll
+C:\CadastroCliente\CadastroClienteCore\CartaoCredito.Application\obj\Debug\net8.0\refint\CartaoCredito.Application.dll
+C:\CadastroCliente\CadastroClienteCore\CartaoCredito.Application\obj\Debug\net8.0\CartaoCredito.Application.pdb
+C:\CadastroCliente\CadastroClienteCore\CartaoCredito.Application\obj\Debug\net8.0\ref\CartaoCredito.Application.dll
+C:\CadastroCliente\CadastroClienteCore\CartaoCredito.Application\obj\Debug\net8.0\CartaoCredito.Application.csproj.CopyComplete
